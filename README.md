@@ -16,9 +16,9 @@ I'm a full stack developer working on a product with a mobile app, a website and
 
 ## The kind of system I work in
 
-A simplified view of the architecture. Slow work moves to a queue so that API calls stay fast.
+Follow one request from the app to the database. Slow work moves to a queue so that API calls stay fast.
 
-<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/desk-architecture.svg" />
+<img width="100%" alt="How one request moves: 1. Sign in with Keycloak and get a token. 2. The app calls the Spring Boot API. 3. The API reads and saves data in PostgreSQL, MongoDB and Redis. 4. AI services help when needed. 5. Slow work goes to a RabbitMQ queue. 6. Workers pick it up in the background. 7. The result is saved." src="./assets/request-flow.svg" />
 
 ## Tech stack
 
