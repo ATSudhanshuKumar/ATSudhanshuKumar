@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. A laptop turns React code into a web page, backed by an API (Java, Spring, RabbitMQ), data stores (PostgreSQL, MongoDB, Redis) and cloud (Docker, Kubernetes, AWS)." src="./assets/fullstack-banner.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. Illustration of a developer with headphones coding at a desk, with a cat and a city view." src="./assets/desk-banner.svg" />
 
 ## About me
 
@@ -12,13 +12,13 @@ I'm a full stack developer working on a product with a mobile app, a website and
 
 ## What I work on
 
-<img width="100%" alt="Web frontend: React, Next.js, TypeScript, Tailwind. Catalog and content: English and Hindi content, with media. Wallet and payments: Purchases, bonuses and failed payments. Invoicing: Branded PDF tax invoices to download. Admin and analytics: Active users, reports and AI insights. Shared libraries: Common code used across services." src="./assets/work-scenes.svg" />
+<img width="100%" alt="Web frontend: React, Next.js, TypeScript, Tailwind. Catalog and content: English and Hindi content, with media. Wallet and payments: Purchases, bonuses and failed payments. Invoicing: Branded PDF tax invoices to download. Admin and analytics: Active users, reports and AI insights. Shared libraries: Common code used across services." src="./assets/desk-work.svg" />
 
 ## The kind of system I work in
 
 A simplified view of the architecture. Slow work moves to a queue so that API calls stay fast.
 
-<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/space-architecture.svg" />
+<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/desk-architecture.svg" />
 
 ## Tech stack
 
@@ -38,7 +38,7 @@ A simplified view of the architecture. Slow work moves to a queue so that API ca
 
 <div align="center">
 
-<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ATSudhanshuKumar&hide_border=true&border_radius=18&background=120D33&ring=A78BFA&fire=22D3EE&currStreakNum=F8FAFC&currStreakLabel=A78BFA&sideNums=F8FAFC&sideLabels=CBD5E1&dates=94A3B8&stroke=334155" />
+<img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=ATSudhanshuKumar&hide_border=true&border_radius=18&background=1E1B4B&ring=FDE68A&fire=F59E0B&currStreakNum=F8FAFC&currStreakLabel=FDE68A&sideNums=F8FAFC&sideLabels=CBD5E1&dates=C7D2FE&stroke=4338CA" />
 
 </div>
 
@@ -52,4 +52,4 @@ A simplified view of the architecture. Slow work moves to a queue so that API ca
 </div>
 -->
 
-<img width="100%" alt="Build. Break. Debug. Repeat." src="./assets/dev-footer.svg" />
+<img width="100%" alt="Build. Break. Debug. Repeat." src="./assets/desk-footer.svg" />
