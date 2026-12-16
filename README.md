@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. React, Next.js, Spring Boot and other tech logos orbit a planet." src="./assets/hero.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. React, Next.js, Spring Boot and other tech logos orbit a planet." src="./assets/space-banner.svg" />
 
 ## About me
 
@@ -18,7 +18,7 @@ I'm a full stack developer working on a product with a mobile app, a website and
 
 A simplified view of the architecture. Slow work moves to a queue so that API calls stay fast.
 
-<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/architecture.svg" />
+<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/space-architecture.svg" />
 
 ## Tech stack
 
