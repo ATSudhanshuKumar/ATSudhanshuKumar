@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. A laptop turns code into a web page, connected to React, Next.js, TypeScript, Tailwind CSS, Java, Spring, PostgreSQL, Docker and AWS." src="./assets/dev-banner.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. A laptop turns React code into a web page, backed by an API (Java, Spring, RabbitMQ), data stores (PostgreSQL, MongoDB, Redis) and cloud (Docker, Kubernetes, AWS)." src="./assets/fullstack-banner.svg" />
 
 ## About me
 
