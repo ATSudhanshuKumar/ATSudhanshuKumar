@@ -1,16 +1,16 @@
 <div align="center">
 
-<img width="100%" alt="Sudhanshu Kumar, Java Backend Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Sudhanshu%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Java%20Backend%20Developer&descSize=20&descAlignY=58" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:7f5af0&height=210&section=header&text=Sudhanshu%20Kumar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=58" />
 
 <a href="https://github.com/ATSudhanshuKumar">
-  <img alt="Java 21 and Spring Boot. Event-driven microservices. Build. Break. Debug. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=600&lines=Java+21+and+Spring+Boot;Event-driven+microservices;Build.+Break.+Debug.+Repeat." />
+  <img alt="Full stack development. Java 21 and Spring Boot. Event-driven microservices. Build. Break. Debug. Repeat." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7F5AF0&center=true&vCenter=true&width=600&lines=Full+stack+development;Java+21+and+Spring+Boot;Event-driven+microservices;Build.+Break.+Debug.+Repeat." />
 </a>
 
 </div>
 
 ## 👋 About me
 
-I'm a backend developer working on a Java 21 and Spring Boot microservices platform that runs on Kubernetes. Most of my work is REST APIs, database design and migrations, and admin and reporting features.
+I'm a full stack developer working on a product with a mobile app, a website and an admin console, backed by Java 21 and Spring Boot microservices on Kubernetes. My work includes REST APIs, database design and migrations, and admin and reporting features.
 
 <!-- Fill these in, then move them out of this comment so they show up:
 - 🌱 I'm currently learning **TOPIC**
