@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. React, Next.js, Spring Boot and other tech logos orbit a planet." src="./assets/orbit-banner.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. A laptop turns code into a web page, connected to React, Next.js, TypeScript, Tailwind CSS, Java, Spring, PostgreSQL, Docker and AWS." src="./assets/dev-banner.svg" />
 
 ## About me
 
@@ -52,4 +52,4 @@ A simplified view of the architecture. Slow work moves to a queue so that API ca
 </div>
 -->
 
-<img width="100%" alt="Build. Break. Debug. Repeat." src="./assets/footer.svg" />
+<img width="100%" alt="Build. Break. Debug. Repeat." src="./assets/dev-footer.svg" />

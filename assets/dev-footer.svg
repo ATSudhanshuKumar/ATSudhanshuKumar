@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 120" width="1040" height="120" role="img" aria-labelledby="t" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Build. Break. Debug. Repeat.</title><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1226"/><stop offset=".6" stop-color="#0d1530"/><stop offset="1" stop-color="#17153f"/></linearGradient>
+<linearGradient id="nm"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+<linearGradient id="mt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbd5e1"/><stop offset="1" stop-color="#64748b"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#3b82f6" stop-opacity=".38"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40,0H0V40" fill="none" stroke="#93c5fd" stroke-opacity=".07"/></pattern>
+<clipPath id="card"><rect width="1040" height="120" rx="18"/></clipPath></defs>
+<style>.fl{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:4 9;animation:fl 1.8s linear infinite}@keyframes fl{to{stroke-dashoffset:-13}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#card)"><rect width="1040" height="120" fill="url(#bg)"/><rect width="1040" height="120" fill="url(#gr)"/>
+<path class="fl" d="M0,60H340" stroke="#22d3ee" stroke-opacity=".7"/><path class="fl" d="M1040,60H700" stroke="#a78bfa" stroke-opacity=".7"/><text x="520" y="67" text-anchor="middle" font-size="22" font-weight="700" fill="url(#nm)">Build. Break. Debug. Repeat.</text></g></svg>
