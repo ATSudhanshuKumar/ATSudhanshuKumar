@@ -12,7 +12,7 @@ I'm a full stack developer working on a product with a mobile app, a website and
 
 ## What I work on
 
-<img width="100%" alt="Web frontend: Interfaces with React, Next.js, TypeScript and Tailwind CSS. Catalog and content: In-app content in English and Hindi, media uploads and app configuration. Wallet and payments: Purchase breakdowns, bonus reports and failed-payment exports. Invoicing: Branded PDF tax invoices and their download flow. Admin and analytics: User management, active-user reports and AI usage insights. Shared libraries: Common error handling and safer HTTP request logging." src="./assets/work.svg" />
+<img width="100%" alt="Web frontend: Interfaces with React, Next.js, TypeScript and Tailwind CSS. Catalog and content: In-app content in English and Hindi, media uploads and app configuration. Wallet and payments: Purchase breakdowns, bonus reports and failed-payment exports. Invoicing: Branded PDF tax invoices and their download flow. Admin and analytics: User management, active-user reports and AI usage insights. Shared libraries: Common error handling and safer HTTP request logging." src="./assets/work-cards.svg" />
 
 ## The kind of system I work in
 
