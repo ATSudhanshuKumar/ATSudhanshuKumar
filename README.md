@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. React, Next.js, Spring Boot and other tech logos orbit a planet." src="./assets/space-banner.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. React, Next.js, Spring Boot and other tech logos orbit a planet." src="./assets/orbit-banner.svg" />
 
 ## About me
 
