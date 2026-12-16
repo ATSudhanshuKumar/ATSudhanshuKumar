@@ -32,52 +32,13 @@ I'm a backend developer working on a Java 21 and Spring Boot microservices platf
 
 A simplified view of the architecture. Slow work moves to a queue so that API calls stay fast.
 
-```mermaid
-flowchart TB
-    clients["Mobile app, website, admin console"]
-    lb["Load balancer"]
-    auth["Keycloak<br/>OAuth2 and JWT"]
-
-    subgraph k8s["Kubernetes"]
-        api["REST services<br/>Java 21, Spring Boot"]
-        workers["Queue consumers<br/>scaled by queue depth"]
-        ai["AI services"]
-    end
-
-    mq[["RabbitMQ"]]
-
-    subgraph data["Data stores"]
-        pg[("PostgreSQL")]
-        mongo[("MongoDB")]
-        redis[("Redis")]
-    end
-
-    clients -->|HTTPS| lb
-    lb --> api
-    clients -.->|sign in| auth
-    api -.->|validate token| auth
-    api -->|publish event| mq
-    mq -->|consume| workers
-    api --> ai
-    api --> data
-    workers --> data
-```
+<img width="100%" alt="Architecture: clients sign in through Keycloak and reach Spring Boot REST services through a load balancer. Services use AI services, PostgreSQL, MongoDB and Redis, and publish events to RabbitMQ for queue consumers." src="./assets/architecture.svg" />
 
 ## 🔄 How code reaches production
 
 Deployments follow GitOps: Git holds the desired state, and the cluster is synced to match it.
 
-```mermaid
-flowchart LR
-    dev["Merge code"] --> ci["GitHub Actions<br/>build image"]
-    ci -->|push| reg[("Image registry")]
-    ci -->|update image tag| git["Manifests repo<br/>Helm charts"]
-    git -->|detect change| argo["Argo CD"]
-    argo -->|sync| cluster["Kubernetes"]
-    reg -->|pull image| cluster
-    cluster -->|metrics, logs, traces| obs["Grafana"]
-    obs -.->|find and fix| dev
-```
+<img width="100%" alt="Delivery: GitHub Actions builds and pushes an image and updates the Helm manifests. Argo CD syncs Kubernetes, and Grafana shows metrics, logs and traces." src="./assets/delivery.svg" />
 
 ## 🛠️ Tech stack
 
