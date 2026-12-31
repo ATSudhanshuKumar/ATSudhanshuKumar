@@ -36,5 +36,3 @@ const sudhanshu = {
 <br/>
 <img width="100%" alt="Web frontend, catalog and content, wallet and payments, invoicing, admin and analytics, shared libraries." src="./assets/desk-work.svg" />
 </details>
-
-<img width="100%" alt="Thanks for stopping by. A little train carries my tech stack." src="./assets/desk-footer.svg" />
