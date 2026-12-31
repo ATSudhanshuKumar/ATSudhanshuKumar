@@ -1,4 +1,4 @@
-<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. Illustration of a developer with headphones coding at a desk, with a cat and a city view." src="./assets/desk-banner.svg" />
+<img width="100%" alt="Sudhanshu Kumar, Full Stack Developer. A backend kitchen: a Keycloak waiter checks ID, a Spring Boot chef cooks with PostgreSQL and Redis, orders hang on a RabbitMQ rail." src="./assets/desk-banner.svg" />
 
 ### Hey, I'm Sudhanshu 👋
 
